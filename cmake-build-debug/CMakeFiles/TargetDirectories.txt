@@ -1,0 +1,3 @@
+/home/mihajlo-stojanovic/CLionProjects/tealang/cmake-build-debug/CMakeFiles/tealang.dir
+/home/mihajlo-stojanovic/CLionProjects/tealang/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/mihajlo-stojanovic/CLionProjects/tealang/cmake-build-debug/CMakeFiles/rebuild_cache.dir

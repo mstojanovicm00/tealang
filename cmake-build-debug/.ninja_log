@@ -1,0 +1,9 @@
+# ninja log v5
+0	27	1762556223994054177	CMakeFiles/tealang.dir/parser.c.o	e7a1cd8f8fc505df
+0	16	1762595557229609388	build.ninja	a9d9a828c9aa1c6d
+0	37	1762555800285121830	CMakeFiles/tealang.dir/lexer.c.o	32ed9547a7121bb1
+0	19	1762556223985053913	CMakeFiles/tealang.dir/main.c.o	a06a0eeb8bce1fb6
+1	26	1762553399387678735	CMakeFiles/tealang.dir/messaging.c.o	955805fa8dbd35a0
+28	44	1762556224010054648	tealang	7c2e4aa92d6ea920
+1	21	1762555595343507821	CMakeFiles/tealang.dir/loader.c.o	5a293f104998d0f
+0	24	1762552432427498204	CMakeFiles/tealang.dir/stringutils.c.o	8cbc4dae13cd393a
