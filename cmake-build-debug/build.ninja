@@ -79,6 +79,12 @@ build CMakeFiles/tealang.dir/messaging.c.o: C_COMPILER__tealang_Debug /home/miha
   OBJECT_DIR = CMakeFiles/tealang.dir
   OBJECT_FILE_DIR = CMakeFiles/tealang.dir
 
+build CMakeFiles/tealang.dir/library.c.o: C_COMPILER__tealang_Debug /home/mihajlo-stojanovic/CLionProjects/tealang/library.c || cmake_object_order_depends_target_tealang
+  DEP_FILE = CMakeFiles/tealang.dir/library.c.o.d
+  FLAGS = -g -std=gnu99
+  OBJECT_DIR = CMakeFiles/tealang.dir
+  OBJECT_FILE_DIR = CMakeFiles/tealang.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target tealang
@@ -87,7 +93,7 @@ build CMakeFiles/tealang.dir/messaging.c.o: C_COMPILER__tealang_Debug /home/miha
 #############################################
 # Link the executable tealang
 
-build tealang: C_EXECUTABLE_LINKER__tealang_Debug CMakeFiles/tealang.dir/main.c.o CMakeFiles/tealang.dir/lexer.c.o CMakeFiles/tealang.dir/stringutils.c.o CMakeFiles/tealang.dir/parser.c.o CMakeFiles/tealang.dir/messaging.c.o
+build tealang: C_EXECUTABLE_LINKER__tealang_Debug CMakeFiles/tealang.dir/main.c.o CMakeFiles/tealang.dir/lexer.c.o CMakeFiles/tealang.dir/stringutils.c.o CMakeFiles/tealang.dir/parser.c.o CMakeFiles/tealang.dir/messaging.c.o CMakeFiles/tealang.dir/library.c.o
   FLAGS = -g
   OBJECT_DIR = CMakeFiles/tealang.dir
   POST_BUILD = :

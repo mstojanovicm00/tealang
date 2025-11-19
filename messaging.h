@@ -8,9 +8,9 @@
 #include <stdio.h>
 
 typedef enum {
-    LEXICAL,
-    SYNTAX,
-    SEMANTIC
+    LEXICAL = 1,
+    SYNTAX = 2,
+    SEMANTIC = 3
 } phase;
 
 typedef enum {

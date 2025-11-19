@@ -2,6 +2,7 @@
 
 #include "lexer.h"
 #include "parser.h"
+#include "library.h"
 
 int main() {
     char input[] = "pour.water...\n"
@@ -18,6 +19,13 @@ int main() {
     /// Parsing
     syntax_tree *tree = parse(tokens);
     print_tree(tree);
+
+    printf("\n");
+
+    /// Semantics
+    message m = analyse(tree);
+    if (m.loc[0] >= 0)
+        print(m);
 
     /// Clearing memory
     clear_lexing(tokens);
