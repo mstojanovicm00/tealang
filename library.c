@@ -8,7 +8,7 @@
 
 char *functions[] = {
         "pour.water",
-        "add.tee",
+        "add.tea",
         "stir",
         "wait",
         "serve"
